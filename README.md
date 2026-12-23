@@ -90,6 +90,10 @@ ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:no
 
 FFmpeg decodes the chosen interval, normalizes pixel aspect ratio, scales/center-crops or letterboxes it, then encodes H.264 video and AAC audio in an MP4 container with fast-start metadata. Each render is written to a temporary directory on the destination filesystem, then published without overwriting existing files. Source bytes are never edited.
 
+## Creator campaigns
+
+For planning authorized clipping campaigns, AI-video shot prompts, caption checks and an earnings model before rendering, see the independent companion toolkit [Content Rewards Studio](https://github.com/Altura-ma/content-rewards-studio). It prepares JSON manifests compatible with this CLI. It does not automate posting or guarantee rewards.
+
 ## Privacy and responsible use
 
 Use videos and audio you own, are licensed to use, or are supplied by a clipping campaign for that purpose. This tool neither grants rights to media nor validates campaign compliance. Disclose sponsorship or AI-generated material where required. It does not retrieve videos from websites, send media to external providers, create AI footage, insert a synthetic voice, automate posting, or inflate views.
