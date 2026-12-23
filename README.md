@@ -1,6 +1,8 @@
 # Local Video Clipper
 
-[Documentation en français](README.fr.md) · [Getting started](#quick-start) · [Security](SECURITY.md)
+[![Tests](https://github.com/Altura-ma/local-video-clipper/actions/workflows/test.yml/badge.svg)](https://github.com/Altura-ma/local-video-clipper/actions/workflows/test.yml)
+
+[Public documentation and quickstart](https://altura-ma.github.io/local-video-clipper/) · [Documentation en français](README.fr.md) · [Getting started](#quick-start) · [Security](SECURITY.md)
 
 A small, privacy-first, open-source video clipping CLI for turning local long-form videos into vertical 9:16 clips for TikTok, YouTube Shorts and Instagram Reels. Cut precise time ranges, crop or fit the footage and batch-export H.264/AAC MP4 files using FFmpeg.
 
