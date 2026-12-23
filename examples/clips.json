@@ -1,0 +1,19 @@
+{
+  "clips": [
+    {
+      "input": "long-video.mp4",
+      "output": "short-01.mp4",
+      "start": "00:01:20.250",
+      "duration": 15,
+      "mode": "crop"
+    },
+    {
+      "input": "long-video.mp4",
+      "output": "short-02.mp4",
+      "start": 145,
+      "duration": 22,
+      "mode": "fit",
+      "size": 720
+    }
+  ]
+}
